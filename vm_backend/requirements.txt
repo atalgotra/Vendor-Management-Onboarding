@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+motor
+python-dotenv
+pydantic
+pydantic-settings
+pydantic-settings
+pymongo
+pyjwt
+bcrypt
+python-multipart

@@ -1,0 +1,55 @@
+# System Files
+.DS_Store
+Thumbs.db
+*~
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Backend / Python
+vm_backend/.venv/
+vm_backend/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Backend Temporary/Data/Sensitive Files
+vm_backend/uploads/
+vm_backend/debug.json
+vm_backend/tokens.json
+vm_backend/output.txt
+vm_backend/user_list.txt
+*.xlsx
+*.csv
+*.tsv
+*.sqlite3
+*.db
+
+# Frontend / Node
+# (Note: vm_frontend has its own .gitignore for specifics, but it's good to list general ones globally too)
+node_modules/
+dist/
+build/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
